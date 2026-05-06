@@ -1,9 +1,16 @@
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
 .skill-bar {
-    background: #eee;
     height: 10px;
+    background: #eee;
 }
 
 .skill-progress {
-    background: blue;
+    width: 0;
     height: 100%;
+    background: purple;
+    transition: 1s;
 }

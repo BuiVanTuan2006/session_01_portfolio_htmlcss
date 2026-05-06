@@ -1,90 +1,150 @@
+```html
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>My Portfolio</title>
+    <!-- CSS file sẽ được tạo riêng -->
     <link rel="stylesheet" href="css/variable.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/hero.css">
     <link rel="stylesheet" href="css/about.css">
-    <link rel="stylesheet" href="css/skills.css">
-    <link rel="stylesheet" href="css/portfolio.css">
     <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="stylesheet" href="css/skills.css">
     <link rel="stylesheet" href="css/footer.css">
 </head>
 <body>
-<header>
-    <div class="logo">Bùi Văn Tuấn</div>
-
-    <input type="checkbox" id="menu-toggle" class="menu-toggle">
-    <label for="menu-toggle" class="menu-icon">&#9776;</label>
-
-    <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
-
-<section class="hero">
-    <h1>Hi, I'm Bùi Văn Tuấn</h1>
-    <p>Full-Stack Developer</p>
-    <a href="#portfolio" class="cta-button">Developer</a>
-</section>
-
-<section id="about" class="about-section">
-    <div class="about-grid">
-        <img src="https://via.placeholder.com/300" alt="">
-        <div>
-            <h2>About Me</h2>
-            <p class="lead">I'm a developer...</p>
-            <p>More info here...</p>
-        </div>
-    </div>
-</section>
-
-<section id="skills" class="skills-section">
-    <h2>My Skills</h2>
-
-    <div class="skill-item">
-        <span>HTML</span>
-        <div class="skill-bar">
-            <div class="skill-progress" style="width:90%"></div>
-        </div>
-    </div>
-
-</section>
-
-<section id="portfolio" class="portfolio-section">
-    <h2>Portfolio</h2>
-    <div class="portfolio-grid">
-
-        <div class="portfolio-item">
-            <img src="https://via.placeholder.com/400x300">
-            <div class="portfolio-overlay">
-                <h3>Project</h3>
+    <!-- Header: Logo + Nav links -->
+    <header>
+        <div class="logo">Bùi Văn Tuấn</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <!-- Hero: Title + Subtitle + CTA Button -->
+    <section class="hero">
+        <h1>Hi, I'm Bùi Văn Tuấn</h1>
+        <p>Full-Stack Developer | UI Designer | Problem Solver</p>
+        <a href="#portfolio" class="cta-button">View my work</a>
+    </section>
+    <section id="about" class="about-section">
+        <div class="about-grid">
+            <img src="https://via.placeholder.com/300">
+            <div>
+                <h2>About Me</h2>
+                <p class="lead">I'm a passionate developer with 3+ years of experience building web applications.</p>
+                <p>Specialized in Frontend development with React and Vue. Also experienced in Backend with Node.js and Python.</p>
             </div>
         </div>
+    </section>
+    <section id="skills" class="skills-section">
+        <h2>My Skills</h2>
 
-    </div>
-</section>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <span>HTML</span>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="95%"></div>
+                </div>
+            </div>
 
-<section id="contact" class="contact-section">
-    <h2>Contact</h2>
-    <form>
-        <input type="text" placeholder="Name">
-        <input type="email" placeholder="Email">
-        <textarea></textarea>
-        <button>Send</button>
-    </form>
-</section>
+            <div class="skill-item">
+                <span>CSS</span>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="90%"></div>
+                </div>
+            </div>
 
-<footer class="footer">
-    <p>© 2026 YourName</p>
-</footer>
+            <div class="skill-item">
+                <span>JavaScript</span>
+                <div class="skill-bar">
+                    div class="skill-progress" data-width="85%"></div>
+                </div>
+            </div>
 
+            <div class="skill-item">
+                <span>React</span>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="80%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- ===== PORTFOLIO ===== -->
+    <section id="portfolio" class="portfolio-section">
+        <h2>Portfolio</h2>
+
+        <div class="portfolio-grid">
+
+            <!-- ITEM -->
+            <a href="#img1" class="portfolio-item">
+                <img src="https://via.placeholder.com/400x300">
+                <div class="overlay">Project 1</div>
+            </a>
+
+            <a href="#img2" class="portfolio-item">
+                <img src="https://via.placeholder.com/400x300">
+                <div class="overlay">Project 2</div>
+            </a>
+
+            <a href="#img3" class="portfolio-item">
+                <img src="https://via.placeholder.com/400x300">
+                <div class="overlay">Project 3</div>
+            </a>
+
+            <a href="#img4" class="portfolio-item">
+                <img src="https://via.placeholder.com/400x300">
+                <div class="overlay">Project 4</div>
+            </a>
+
+            <a href="#img5" class="portfolio-item">
+                <img src="https://via.placeholder.com/400x300">
+                <div class="overlay">Project 5</div>
+            </a>
+
+            <a href="#img6" class="portfolio-item">
+                <img src="https://via.placeholder.com/400x300">
+                <div class="overlay">Project 6</div>
+            </a>
+
+        </div>
+    </section>
+
+<!-- LIGHTBOX -->
+    <div id="img1" class="lightbox"><img src="https://via.placeholder.com/800"><a href="#">×</a></div>
+    <div id="img2" class="lightbox"><img src="https://via.placeholder.com/800"><a href="#">×</a></div>
+
+<!-- ===== CONTACT ===== -->
+    <section id="contact">
+        <div class="contact-wrapper">
+
+            <div>
+                <h3>Contact</h3>
+                <p>Email: tuan190606@gmail.com</p>
+            </div>
+
+            <form>
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea required></textarea>
+                <button>Send</button>
+            </form>
+
+        </div>
+    </section>
+
+<!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2026 YourName</p>
+    </footer>
+
+    <script src="js/main.js"></script>
 </body>
 </html>

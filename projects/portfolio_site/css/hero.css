@@ -1,9 +1,47 @@
 .hero {
-    height: 100vh;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        var(--color-primary),
+        var(--color-secondary)
+    );
+
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(45deg, #6366f1, #8b5cf6);
+
+    text-align: center;
     color: white;
-    flex-direction: column;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    margin: 15px 0;
+}
+
+/* CTA button */
+.cta-button {
+    padding: 12px 25px;
+    background: white;
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
 }
