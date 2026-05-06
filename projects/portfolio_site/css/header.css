@@ -1,0 +1,13 @@
+header {
+    position: sticky;
+    top: 0;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+nav a {
+    margin-left: 15px;
+    text-decoration: none;
+}

@@ -1,0 +1,9 @@
+.skill-bar {
+    background: #eee;
+    height: 10px;
+}
+
+.skill-progress {
+    background: blue;
+    height: 100%;
+}
